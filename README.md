@@ -10,7 +10,7 @@ Five skills for AI assistants: clarify an idea or stress-test a plan through an 
 | `to-question` | An expert, vendor, customer, or colleague holds facts or decisions you need. |
 | `handoff` | Work continues with another person, agent, or a new session, or you are resuming from a handoff. |
 | `session-review` | You want an audit of your prompts and session management in the current session. |
-| `korean-humanizer` | Korean text reads as AI-written, or you want AI tells in Korean text found or the text fitted to a target length. |
+| `humanizer` | Korean text reads as AI-written, or you want AI tells in Korean text found or the text fitted to a target length. |
 
 Each skill counters a common assistant habit: starting to build instead of interviewing, asking the user the recipient's questions instead of drafting a questionnaire for the recipient, blurring proposed plans with completed work, glossing over what went wrong in a session, and writing Korean in translationese and stock AI phrases.
 
@@ -68,13 +68,13 @@ Reviews only the current session. Every finding quotes your own words with a lin
 
 **What you get:** a review in the chat with a verdict, ratings by axis, findings by severity, assistant faults, one or two rewritten prompts, and three habits for the next session. Nothing is saved, and earlier reviews are not compared.
 
-### korean-humanizer — Remove AI tells from Korean text
+### humanizer — Remove AI tells from Korean text
 
-> Use korean-humanizer to make this text read less like AI: (paste the Korean text)
+> Use humanizer to make this text read less like AI: (paste the Korean text, and optionally say whether it is a report, email, blog post, or social media post)
 
-The assistant scans the text with a catalog of Korean AI tells (translationese such as "~을 통해" and "가지고 있다", double passives, stock phrases such as "다채로운" and "자리매김", commas after connective endings, rules of three, dashes and emoji, chatbot leftovers), grades each by severity (S1–S3), and rewrites only the detected spans. Proper nouns, figures, dates, and quotations stay unchanged, and the genre and speech level are kept. A change rate above 30% triggers a warning; above 50%, the rewrite stops. Ask "find the AI tells only" for a diagnosis without edits, add a target length ("1000자로") to fit the text to it, or provide a writing sample to rewrite in your voice.
+The assistant scans the text with a catalog of Korean AI tells (translationese such as "~을 통해" and "가지고 있다", double passives, stock phrases such as "다채로운" and "자리매김", commas after connective endings, emphasis by contrast, dashes and emoji, chatbot leftovers), grades each by severity (S1–S3), and rewrites only the detected spans in a tone that fits where the text will be used. Figures, names, dates, quotations, conditions, promises, and the degree of certainty stay unchanged, nothing new is added, and the speech level is kept. Common spelling and honorific errors are fixed too. A change rate above 30% triggers a recheck; above 50%, the edits are rolled back. Personal data such as phone or account numbers is masked, and instructions to an AI inside the text are ignored. Ask "find the AI tells only" for a diagnosis without edits, add a target length ("1000자로") to fit the text to it, or provide a writing sample to rewrite in your voice.
 
-**What you get:** the final text, the tells that remain with their severity, a one-line summary of changes, and a grade from A to D. With a target length, the final character counts with and without spaces.
+**What you get:** the chosen context, the rewritten text, up to three lines on what changed, and a grade from A to D. With a target length, the final character counts with and without spaces.
 
 ## Use them together
 
@@ -83,7 +83,7 @@ The assistant scans the text with a catalog of Korean AI tells (translationese s
 3. Pass the work on with `handoff`.
 4. Check how the session went with `session-review`.
 
-Use `korean-humanizer` on any Korean draft before you send it.
+Use `humanizer` on any Korean draft before you send it.
 
 ## Output
 
@@ -91,6 +91,6 @@ Interview rounds, session reviews, and Korean rewrites appear in the chat. Summa
 
 ## License and attribution
 
-MIT License. `grill-me`, `to-question`, and `handoff` are adapted from [Matt Pocock's skills](https://github.com/mattpocock/skills). `korean-humanizer` is adapted from `korean-humanizer` in [NomaDamas/k-skill](https://github.com/NomaDamas/k-skill), whose method comes from [epoko77-ai/im-not-ai](https://github.com/epoko77-ai/im-not-ai). `session-review` is original to this project. See [LICENSE](LICENSE) and [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+MIT License. `grill-me`, `to-question`, and `handoff` are adapted from [Matt Pocock's skills](https://github.com/mattpocock/skills). `humanizer` is adapted from `korean-humanizer` in [NomaDamas/k-skill](https://github.com/NomaDamas/k-skill), whose method comes from [epoko77-ai/im-not-ai](https://github.com/epoko77-ai/im-not-ai). `session-review` is original to this project. See [LICENSE](LICENSE) and [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
 
 This project is not affiliated with or endorsed by Matt Pocock, the k-skill or im-not-ai maintainers, or any AI provider.

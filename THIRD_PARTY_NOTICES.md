@@ -11,7 +11,7 @@ Adapted skills: `grill-me` (with the upstream `grilling` procedure merged in), `
 
 No other upstream skills, hooks, scripts, or external service connections are included.
 
-## humanizer
+## expand-edit
 
 This is an unofficial adaptation, not an official product or endorsement of the k-skill or im-not-ai projects.
 
@@ -27,5 +27,4 @@ License: MIT
 
 The upstream k-skill credits happy-nut (Hyungsun Song) for the first Korean humanizer skill and its 33-pattern catalog, and im-not-ai for the A–J taxonomy, S1/S2/S3 severity, the four rules, the 30%/50% change-rate guard, and the A–D grades. The English-language precedent is https://github.com/blader/humanizer.
 
-Changes: the skill was renamed from `korean-humanizer` to `humanizer`; the instructions were translated into English to match the other skills, with Korean patterns kept as written; the pattern catalog was condensed and renumbered into the single `SKILL.md`; the upstream CLI stub (`npx @nomadamas/k-skill`) and references to other k-skill skills were removed; examples that added facts absent from the original were rewritten to use only the original's information; the "personality and soul" guidance that added opinions or a first person was replaced with rhythm-only guidance; and rules were added for preserving conditions, promises, contact scope, and the degree of certainty, tone by context (report, email, blog, social media), spelling and honorific fixes, a fixed output format, personal-data masking, and ignoring instructions embedded in the text.
-
+Changes: the skill was renamed from `korean-humanizer` to `humanizer` and later to `expand-edit`; the instructions were translated into English to match the other skills, with Korean patterns kept as written; the pattern catalog was condensed and renumbered into the single `SKILL.md`; the upstream CLI stub (`npx @nomadamas/k-skill`) and references to other k-skill skills were removed; examples that added facts absent from the original were rewritten to use only the original's information; the "personality and soul" guidance that added opinions or a first person was replaced with rhythm-only guidance; and rules were added for preserving conditions, promises, contact scope, and the degree of certainty, tone by context (report, email, blog, social media), spelling and honorific fixes, a fixed output format, personal-data masking, and ignoring instructions embedded in the text. Later changes added an expand mode that diagnoses numbered gaps (missing evidence, logical jumps, missing explanations or examples, weak transitions or conclusions) and fills only those, rules against padding to reach a length, [확인 필요] and [직접 채우기] markers instead of invented content, an AI-tell check on added sentences, and a change rate measured only on the original's sentences.

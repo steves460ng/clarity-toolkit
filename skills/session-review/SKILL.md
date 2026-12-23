@@ -34,8 +34,8 @@ Users do not scroll back to find a message by its turn number. Never show turn n
 4. **Choose the mode:** brief mode if there are no friction points, full mode if there is at least one. The number of messages is not the criterion.
 5. **Rate each axis** using the rubric below.
 6. **List findings** in order of severity.
-7. **Rewrite** the one or two user prompts whose friction cost the most.
-8. **Name three habits** to change in the next session, stated as concrete actions.
+7. **Rewrite** the one or two user prompts whose friction cost the most. Skip this if no friction came from the user's wording.
+8. **Name up to three habits** to change in the next session, stated as concrete actions. Each must answer a finding; do not add one to reach three.
 
 ## Rubric
 
@@ -43,12 +43,14 @@ Rate each axis as Good, Fair, Poor, or Not assessable. Do not use numeric scores
 
 | Axis | Good signals | Poor signals |
 |---|---|---|
-| Goal clarity | States the deliverable and what counts as done | Open-ended requests ("clean this up a bit") |
+| Goal clarity | States the deliverable and what counts as done | The wanted result cannot be told from the request ("clean this up a bit") |
 | Context | Gives audience, constraints, and background | The assistant had to ask or guessed wrong |
 | Revision instructions | Says what to change and why | "Not good", "again" |
 | Session management | Stays on one topic; hands off at the right time | Unrelated topics mixed; context lost after a long session |
 | Efficiency | Converges in few exchanges | The same revision repeats |
 | Use of capabilities | Uses skills, documents, scheduled tasks, and similar features where they fit | Works around them manually |
+
+Judge requests by whether the result is clear, not by how many steps they spell out. Leaving the method open is not a fault when the wanted result and constraints are clear. Prescribing steps the task did not need is a finding only when it caused rework or held back a better result.
 
 Severity:
 - **High:** the result was wrong, or major rework followed.
@@ -91,12 +93,12 @@ Keep tables to a minimum and use lists so the review reads well on narrow screen
 
 Write "None" if there are none.
 
-**Rewritten prompt:**
+**Rewritten prompt** (omit if skipped in step 7):
 > Original
 > Rewrite
 - Difference: one line.
 
-**Three habits for the next session:** stated as actions, for example "State the deliverable format and length in the first request."
+**Habits for the next session** (up to three): stated as actions, for example "State the deliverable format and length in the first request."
 
 ## Brief mode (no friction points)
 

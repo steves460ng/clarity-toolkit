@@ -56,7 +56,7 @@ The assistant drafts the document instead of asking you questions you cannot ans
 
 > Use handoff to summarize this conversation. The next session will start with the mobile screen design.
 
-Separates confirmed decisions, completed work with evidence, proposals, open questions, and next actions. Passwords and tokens are replaced with `[REDACTED]`. When you paste a handoff into a new conversation, the assistant treats it as context to verify, not as proof of current state.
+Separates confirmed decisions, completed work with evidence, approaches already tried and set aside, choices left to the next worker, proposals, open questions, and next actions. Passwords and tokens are replaced with `[REDACTED]`. When you paste a handoff into a new conversation, the assistant treats it as context to verify, not as proof of current state.
 
 **What you get:** a handoff document the next person or session can continue from. A new conversation does not remember earlier ones unless the tool provides memory; carry the handoff over yourself.
 
@@ -66,7 +66,7 @@ Separates confirmed decisions, completed work with evidence, proposals, open que
 
 Reviews only the current session. Every finding quotes your own words with a line of context, so you do not have to scroll back to find the message. Each friction point is attributed to the user, the assistant, both, or the nature of the task, and assistant faults are reported in their own section, each with a countermeasure you can apply, such as a standing instruction to add. The tone is direct: no courtesy praise and no padded findings. A session without friction gets a brief review.
 
-**What you get:** a review in the chat with a verdict, ratings by axis, findings by severity, assistant faults, one or two rewritten prompts, and three habits for the next session. Nothing is saved, and earlier reviews are not compared.
+**What you get:** a review in the chat with a verdict, ratings by axis, findings by severity, assistant faults, up to two rewritten prompts, and up to three habits for the next session. Nothing is saved, and earlier reviews are not compared.
 
 ### expand-edit — Polish Korean text and fill its gaps
 

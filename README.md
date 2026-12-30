@@ -2,7 +2,7 @@
 
 [한국어 README](README.ko.md)
 
-Five skills for AI assistants: clarify an idea or stress-test a plan through an interview, prepare questions for someone who holds the answers, hand work over to the next person or session, audit how a session went, and polish Korean text by removing AI tells and filling real gaps.
+Six skills for AI assistants: clarify an idea or stress-test a plan through an interview, prepare questions for someone who holds the answers, hand work over to the next person or session, audit how a session went, write natural Korean from the start, and polish existing Korean text by removing AI tells and filling real gaps.
 
 | Skill | Use it when |
 | --- | --- |
@@ -10,6 +10,7 @@ Five skills for AI assistants: clarify an idea or stress-test a plan through an 
 | `to-question` | An expert, vendor, customer, or colleague holds facts or decisions you need. |
 | `handoff` | Work continues with another person, agent, or a new session, or you are resuming from a handoff. |
 | `session-review` | You want an audit of your prompts and session management in the current session. |
+| `natural-korean` | You need new Korean text, a translation into Korean, or Korean interface copy. |
 | `expand-edit` | Korean text reads as AI-written, says too little, or needs to fit a target length, or you want its AI tells and gaps found. |
 
 Each skill counters a common assistant habit: starting to build instead of interviewing, asking the user the recipient's questions instead of drafting a questionnaire for the recipient, blurring proposed plans with completed work, glossing over what went wrong in a session, and writing Korean in translationese and stock AI phrases, or padding it to reach a length.
@@ -28,7 +29,7 @@ Each skill is a single, self-contained file at `skills/<name>/SKILL.md`, with a 
 If the assistant can read GitHub and add skills or instructions in your tool, paste this into a conversation:
 
 > https://github.com/steves460ng/clarity-toolkit
-> Read the five SKILL.md files under `skills/` and install them as skills in this tool. If a skill with the same name already exists, update it instead of creating a duplicate. If this tool cannot install skills, tell me where to put each file or how to add it as a custom instruction instead. Do not change any other settings.
+> Read the six SKILL.md files under `skills/` and install them as skills in this tool. If a skill with the same name already exists, update it instead of creating a duplicate. If this tool cannot install skills, tell me where to put each file or how to add it as a custom instruction instead. Do not change any other settings.
 
 ## Usage
 
@@ -68,6 +69,16 @@ Reviews only the current session. Every finding quotes your own words with a lin
 
 **What you get:** a review in the chat with a verdict, ratings by axis, findings by severity, assistant faults, up to two rewritten prompts, and up to three habits for the next session. Nothing is saved, and earlier reviews are not compared.
 
+### natural-korean — Write natural Korean from the start
+
+> Use natural-korean to write an email telling a client that delivery will be two days late.
+
+> Use natural-korean to translate this notice into Korean: (paste the text)
+
+For new Korean text, translations into Korean, and interface copy. The assistant first settles who is writing to whom, where the text appears, and what the reader should do, and picks the speech level from that. It then writes in Korean sentence patterns instead of converting English ones, keeps honorifics in proportion, and avoids translationese and stock AI phrases. Translations are compared with the source for lost meaning, conditions, and certainty. For interface copy, it also covers buttons, error messages, line breaks, and particles after variables, so users never see "을(를)". Facts and commitments are not invented; unknown details stay as placeholders.
+
+**What you get:** the finished text without a lead-in, plus one line only when an assumption or a placeholder needs your attention. To polish text you already have, use `expand-edit`. The instructions in this skill are written in Korean.
+
 ### expand-edit — Polish Korean text and fill its gaps
 
 > Use expand-edit to make this text read less like AI: (paste the Korean text, and optionally say whether it is a report, email, blog post, or social media post)
@@ -87,14 +98,14 @@ In every mode, figures, names, dates, quotations, conditions, promises, the degr
 3. Pass the work on with `handoff`.
 4. Check how the session went with `session-review`.
 
-Use `expand-edit` on any Korean draft before you send it.
+Write new Korean text with `natural-korean`, and use `expand-edit` on any existing Korean draft before you send it.
 
 ## Output
 
-Interview rounds, session reviews, and Korean rewrites appear in the chat. Summaries, questionnaires, and handoffs are created as an editable document when the session supports it; otherwise they come as one copyable Markdown block. A `.md` file is created only on request.
+Interview rounds, session reviews, and Korean texts and rewrites appear in the chat. Summaries, questionnaires, and handoffs are created as an editable document when the session supports it; otherwise they come as one copyable Markdown block. A `.md` file is created only on request.
 
 ## License and attribution
 
-MIT License. `grill-me`, `to-question`, and `handoff` are adapted from [Matt Pocock's skills](https://github.com/mattpocock/skills). `expand-edit` is adapted from `korean-humanizer` in [NomaDamas/k-skill](https://github.com/NomaDamas/k-skill), whose method comes from [epoko77-ai/im-not-ai](https://github.com/epoko77-ai/im-not-ai). `session-review` is original to this project. See [LICENSE](LICENSE) and [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+MIT License. `grill-me`, `to-question`, and `handoff` are adapted from [Matt Pocock's skills](https://github.com/mattpocock/skills). `expand-edit` is adapted from `korean-humanizer` in [NomaDamas/k-skill](https://github.com/NomaDamas/k-skill), whose method comes from [epoko77-ai/im-not-ai](https://github.com/epoko77-ai/im-not-ai). `session-review` and `natural-korean` are original to this project. See [LICENSE](LICENSE) and [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
 
 This project is not affiliated with or endorsed by Matt Pocock, the k-skill or im-not-ai maintainers, or any AI provider.

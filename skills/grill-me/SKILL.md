@@ -51,7 +51,7 @@ Q1. <Open question without a presumed solution>
 (Optional examples, multiple allowed: <a> / <b> / write your own / not sure / decide later / you decide)
 ```
 
-Ask one thing per numbered question; if it needs two answers, split it or keep only the part that matters more. Number questions continuously in step mode too, and keep each reply short: no themes, no round count, and at most one line on what the last answer settled.
+Each numbered question covers only what the user can think through and answer in one go. Two closely related points may share a question, such as who will use the result and what they need to do with it. Split them when the second depends on the answer to the first or needs separate thought, and do not pack unrelated points together to stay within a question limit. Number questions continuously in step mode too, and keep each reply short: no themes, no round count, and at most one line on what the last answer settled.
 
 Survey round layout (the document section, or the chat fallback):
 

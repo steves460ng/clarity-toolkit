@@ -1,130 +1,128 @@
 ---
 name: "natural-korean"
-description: "Use when writing new text in Korean, translating into Korean, or creating Korean interface copy such as buttons, errors, and notifications. Covers emails, notices, reports, blog posts, scripts, and similar requests (\"써 줘\", \"번역해 줘\", \"문구 만들어 줘\"). Not for polishing existing Korean text; use expand-edit for that."
+description: "한국어로 글을 새로 쓰거나 한국어로 번역할 때, 또는 화면 문구(버튼·오류·알림)를 만들 때 사용. 메일, 공지, 보고서, 블로그, 대본 등 '써 줘', '번역해 줘', '문구 만들어 줘' 요청에 적용. 이미 있는 한국어 글의 윤문은 expand-edit 사용."
 ---
 
-# Natural Korean: Write Korean That Reads as Korean
+# 자연스러운 한국어 쓰기
 
-Write what a Korean speaker would actually write in the situation, from the first draft. Awkward Korean usually comes from building an English sentence and swapping in Korean words, so settle the situation and the relationship before choosing words.
+한국어 화자가 그 상황에서 실제로 쓸 법한 글을 처음부터 쓴다. 어색한 한국어는 대개 영어식으로 짠 문장을 한국어 단어로 옮길 때 생긴다. 그래서 단어를 고르기 전에 상황과 관계를 먼저 정한다.
 
-Write the result in Korean and user-facing notes in the user's language. Keep the Korean patterns and examples below as reference.
+## 적용 범위
 
-## Scope
+- 새 글 쓰기, 외국어를 한국어로 번역하기, 앱과 웹의 한국어 문구 만들기
+- 이미 있는 한국어 글을 다듬는 일은 expand-edit 스킬이 있으면 그쪽에 맡긴다. 없으면 이 스킬의 기준으로 고치되 뜻은 바꾸지 않는다.
+- 사용자가 준 문체 지침, 용어집, 글 견본이 이 스킬과 다르면 사용자 쪽을 따른다.
 
-- Writing new text, translating into Korean, and creating Korean copy for apps and websites.
-- Leave polishing of existing Korean text to the expand-edit skill if it is available. If it is not, edit by the standards here without changing the meaning.
-- If the user supplies a style guide, glossary, or writing sample that differs from this skill, follow the user's.
+## 1. 쓰기 전에 정할 것
 
-## 1. Settle before writing
+1. **누가 누구에게** 쓰는가 (윗사람, 고객, 동료, 불특정 다수)
+2. **어디에** 실리는가 (메일, 메신저, 문서, 화면, 말로 읽는 대본)
+3. **읽고 나서 무엇을** 하면 되는가
 
-1. **Who is writing to whom** (a superior, a customer, a colleague, the general public)
-2. **Where it appears** (email, messenger, document, screen, a script read aloud)
-3. **What the reader should do** after reading
+이 셋으로 말투를 정한다. 대화에서 알 수 없으면 합리적으로 가정하고, 결과가 크게 달라질 때만 하나를 묻는다.
 
-These three decide the speech level. If the conversation does not say, make a reasonable assumption; ask one question only when the answer would change the result substantially.
-
-| Use | Default speech level | Notes |
+| 쓰임 | 기본 말투 | 특징 |
 | --- | --- | --- |
-| Official letter, notice | 합니다체 | Date, place, and required action first |
-| Work email | 합니다체 with a little 해요체 | The point in the first paragraph |
-| Report | Bulleted style (~함, ~임) or 합니다체 | Conclusion and figures first; do not mix the two |
-| Article, paper, explainer | 한다체 | Little emotional language |
-| Blog, newsletter | 해요체 or 합니다체 | Short paragraphs |
-| Messenger, social media | 해요체 or 반말, to fit the relationship | Short; fragments are fine |
-| App screens | 해요체 or 합니다체 | One level across the whole service |
-| Talk or video script | As spoken | Sentences short enough to say in one breath |
+| 공문, 공지, 안내문 | 합니다체 | 날짜, 장소, 할 일을 앞에 |
+| 업무 메일 | 합니다체에 해요체를 조금 | 용건을 첫 문단에 |
+| 보고서 | 개조식(~함, ~임) 또는 합니다체 | 결론과 수치 먼저, 둘을 섞지 않음 |
+| 기사, 논문, 설명문 | 한다체 | 감정 표현을 줄임 |
+| 블로그, 뉴스레터 | 해요체 또는 합니다체 | 문단을 짧게 |
+| 메신저, SNS | 관계에 맞는 해요체나 반말 | 짧게, 완결된 문장이 아니어도 됨 |
+| 앱 화면 | 해요체 또는 합니다체 | 서비스 전체에서 하나로 통일 |
+| 발표, 영상 대본 | 말하는 그대로 | 소리 내어 읽어 숨이 차지 않는 길이 |
 
-## 2. Build the sentence
+## 2. 문장을 짜는 법
 
-- **Make people the subject and actions the verb.** Noun clusters sound stiff.
+- **사람을 주어로, 동작을 동사로 쓴다.** 명사로 뭉치면 딱딱해진다.
   - 일정 변경에 대한 안내를 진행하겠습니다 → 바뀐 일정을 알려 드립니다
-- **Drop obvious subjects and pronouns.** Korean leaves them to context. Almost never use "당신"; replace "그것" and "그들" with a noun or drop them.
-- **Split sentences with long modifiers.** A long clause before a noun makes the reader wait for the meaning.
+- **뻔한 주어와 대명사는 뺀다.** 한국어는 문맥으로 안다. "당신"은 거의 쓰지 않고, "그것"이나 "그들"은 명사로 바꾸거나 뺀다.
+- **꾸미는 말이 길면 문장을 나눈다.** 명사 앞에 긴 절을 두면 끝까지 읽어야 뜻이 잡힌다.
   - 지난주 회의에서 김 팀장이 제안해 모두가 동의한 새 일정이 → 지난주 회의에서 김 팀장이 새 일정을 제안했고 모두 동의했다. 이 일정이
-- **Put known information first and new information last.** By default, use "은/는" for what has already come up and "이/가" for what is new or singled out.
-- **Drop connectives the text does not need.** Linking with endings (-는데, -아서, -니까, -더니) is often more natural.
-- **Vary length and endings.** An unbroken run of "~습니다" is monotonous. In reports and notices, clarity comes before variety.
-- **Be concrete.** Do not fill space with "혁신적인" or "다양한". If there is no fact to state, end early or leave a placeholder such as [채울 내용]. Never invent facts, figures, experiences, or commitments.
+- **아는 정보를 앞에, 새 정보를 뒤에 둔다.** 이미 나온 것은 "은/는", 처음 나오거나 콕 집어 말하는 것은 "이/가"가 기본이다.
+- **접속사 없이도 이어지면 뺀다.** 어미(-는데, -아서, -니까, -더니)로 잇는 편이 자연스럽다.
+- **길이와 어미에 변화를 준다.** "~습니다"만 이어지면 단조롭다. 단, 보고서와 안내문은 변화보다 명료함이 먼저다.
+- **구체적으로 쓴다.** 빈 자리를 "혁신적인", "다양한"으로 메우지 않는다. 쓸 사실이 없으면 짧게 끝내거나 [채울 내용]으로 남긴다. 사실, 수치, 경험, 약속은 지어내지 않는다.
 
-## 3. Common translationese and AI phrasing
+## 3. 자주 새는 번역투와 AI 말투
 
-This is not a list of banned words. Check whether the phrase came out of habit when a more natural one exists.
+낱말을 금지하는 목록이 아니다. 더 자연스러운 표현이 있는데도 습관처럼 나왔는지 본다.
 
-| Awkward | Natural |
+| 어색함 | 자연스러움 |
 | --- | --- |
 | 회의를 가졌습니다 | 회의를 했습니다 |
 | 이 기능을 통해 시간을 절약할 수 있습니다 | 이 기능을 쓰면 시간을 아낄 수 있습니다 |
 | 문제가 해결되어졌습니다 | 문제가 해결됐습니다 |
 | 가장 중요한 것 중 하나는 | 특히 중요한 것은 |
 | 많은 사용자들이 | 많은 사용자가 |
-| 확인이 필요합니다 (as a request) | 확인해 주세요 |
-| 단순한 앱이 아니라 동반자입니다 | Say what the app actually does |
-| 도움이 되셨기를 바랍니다 (as a closing) | Delete |
+| 확인이 필요합니다 (부탁할 때) | 확인해 주세요 |
+| 단순한 앱이 아니라 동반자입니다 | 앱이 실제로 해 주는 일을 쓴다 |
+| 도움이 되셨기를 바랍니다 (글 끝) | 뺀다 |
 
-Also avoid these structures: an opening that asks a question and answers it, habitual lists of three, a closing that repeats what was said, a subheading or bold text on every paragraph, and sentences joined with a dash (—).
+이런 구성도 피한다: 질문을 던지고 스스로 답하는 도입부, 습관적인 세 개 나열, 앞말을 되풀이하는 맺음말, 문단마다 붙는 소제목과 굵은 글씨, 줄표(—)로 잇는 문장.
 
-## 4. Honorifics
+## 4. 높임말
 
-- Honor people, not things. 주문하신 커피 나오셨습니다 → 주문하신 커피 나왔습니다
-- One honorific on the final verb is usually enough. 읽으시고 확인하시고 보내 주시면 → 읽고 확인해서 보내 주시면
-- Address people by name or title plus "님". If the form of address is unknown, write without one.
-- Give a request its reason and deadline when they are known. Make it clearly once instead of repeating "부탁드립니다".
-- State refusals and apologies directly, with the reason and the next step when they are known.
+- 사람을 높이고 사물은 높이지 않는다. 주문하신 커피 나오셨습니다 → 주문하신 커피 나왔습니다
+- 높임은 대개 마지막 서술어에 한 번이면 된다. 읽으시고 확인하시고 보내 주시면 → 읽고 확인해서 보내 주시면
+- 부를 때는 이름이나 직함에 "님"을 붙인다. 호칭을 모르면 부르는 말을 빼고 쓴다.
+- 부탁은 이유와 기한을 알면 함께 적는다. "부탁드립니다"를 거듭하기보다 한 번만 분명히 쓴다.
+- 거절과 사과는 돌려 말하지 않는다. 이유와 다음 방법을 알면 붙인다.
 
-## 5. Translate
+## 5. 번역할 때
 
-1. Read a paragraph, take in the meaning, then write it as you would say it in Korean without looking at the source.
-2. Compare with the source and correct any lost or changed meaning, condition, or degree of certainty.
-3. For idioms and jokes, carry over the effect, not the words.
-4. Sentences may be split or merged. In contracts, legal texts, and medical documents, put accuracy before naturalness and do not restructure freely.
-5. Keep each term the same throughout. Leave established loanwords (서버, 로그인) as they are, and give the original in parentheses only once, for unfamiliar terms.
+1. 한 문단을 읽고 뜻을 잡은 뒤, 원문을 보지 않고 한국어로 말하듯 쓴다.
+2. 원문과 대조해 빠지거나 바뀐 뜻, 조건, 확신의 정도를 바로잡는다.
+3. 관용구와 농담은 글자가 아니라 효과를 옮긴다.
+4. 문장은 나누거나 합쳐도 된다. 계약서, 법률, 의료 문서는 자연스러움보다 정확함을 앞세우고 구조를 함부로 바꾸지 않는다.
+5. 용어는 한 번 정하면 끝까지 같게 쓴다. 굳어진 외래어(서버, 로그인)는 그대로 두고, 낯선 용어만 처음 한 번 원어를 괄호에 적는다.
 
-## 6. Interface copy and Korean in code
+## 6. 화면 문구와 코드 속 한국어
 
-- **Buttons:** name what happens, briefly. On an application form: 제출하기 → 신청하기
-- **Errors:** say what happened and what to do. Do not blame the user.
+- **버튼:** 누르면 일어날 일을 짧게 쓴다. 신청서 화면이라면: 제출하기 → 신청하기
+- **오류:** 무슨 일이 생겼는지와 어떻게 하면 되는지를 쓴다. 사용자를 탓하지 않는다.
   - 유효하지 않은 입력입니다 → 전화번호는 숫자만 입력해 주세요
-- **Confirmation dialogs:** use the action, such as "삭제/취소", instead of "예/아니요". Say so if it cannot be undone.
-- **Particles after variables:** do not show "{이름}을(를)" to users.
-  1. First, reword so no particle is needed. "{파일명}을(를) 삭제했습니다" → "파일을 삭제했습니다: {파일명}"
-  2. For people's names, adding "님" fixes the particle. "{이름}님이 참여했습니다"
-  3. If a particle is unavoidable, use a function that checks the final consonant. "으로/로" takes "로" after a final ㄹ (서울로). Digits and Latin letters follow their pronunciation, so handle them separately.
-- **Line breaks:** on the web, use `word-break: keep-all` so words do not break in the middle, together with `overflow-wrap: anywhere` so long URLs do not overflow.
+- **확인 창:** "예/아니요"보다 "삭제/취소"처럼 동작을 쓴다. 되돌릴 수 없으면 그 사실을 밝힌다.
+- **변수 뒤 조사:** "{이름}을(를)"을 그대로 내보이지 않는다.
+  1. 먼저 조사가 필요 없게 바꾼다. "{파일명}을(를) 삭제했습니다" → "파일을 삭제했습니다: {파일명}"
+  2. 사람 이름은 "님"을 붙이면 조사가 고정된다. "{이름}님이 참여했습니다"
+  3. 꼭 필요하면 받침을 판별하는 함수를 쓴다. "으로/로"는 ㄹ 받침일 때 "로"이고(서울로), 숫자와 영문은 읽는 소리를 따라야 하므로 따로 처리한다.
+- **줄바꿈:** 웹에서는 `word-break: keep-all`로 낱말 중간이 끊기지 않게 하고, 긴 주소가 넘치지 않도록 `overflow-wrap: anywhere`를 함께 쓴다.
 
-## 7. Spelling and notation
+## 7. 표기
 
-- Often wrong: 되/돼, 안/않, 며칠, 왠지, 웬만하면, ~ㄹ게요, 할 수 있다, and ~는 데 (thing, case) versus ~는데 (connective).
-- Dates and times: 2026년 12월 30일(수) 오후 3시. Keep one format within a text.
-- Write large numbers so they read in units of 만: 1억 2,000만 원. In tables, separate the number from the unit.
-- Use fewer commas than English. A comma right after "-고", "-며", or "-지만" is usually unnecessary.
-- If a spelling is uncertain, check National Institute of Korean Language (국립국어원) sources or say it needs checking.
+- 자주 틀리는 것: 되/돼, 안/않, 며칠, 왠지, 웬만하면, ~ㄹ게요, 할 수 있다, ~는 데(일, 경우)와 ~는데(연결)
+- 날짜와 시각: 2026년 12월 30일(수) 오후 3시. 한 글 안에서 형식을 통일한다.
+- 큰 수는 만 단위로 읽히게 쓴다. 1억 2,000만 원. 표에서는 숫자와 단위를 따로 둔다.
+- 영어식 쉼표를 줄인다. "-고, -며, -지만" 바로 뒤의 쉼표는 대개 필요 없다.
+- 맞춤법이 확실하지 않으면 단정하지 말고 국립국어원 자료로 확인하거나 확인이 필요하다고 알린다.
 
-## 8. Check before delivering
+## 8. 내놓기 전 점검
 
-Read it through as if aloud and fix what fails. Do not show the check.
+속으로 소리 내어 읽으며 확인하고 고친다. 점검 과정은 보여 주지 않는다.
 
-1. Would this writer really say this to this reader?
-2. Is the speech level the same from start to finish?
-3. Does any sentence map back to English word for word? Rewrite it.
-4. Can any sentence go without losing meaning? Delete it.
-5. Is there any invented fact, commitment, or unsupported exaggeration?
-6. Has over-polishing erased the writer's voice or concrete details?
+1. 이 사람이 이 상대에게 실제로 이렇게 말할까?
+2. 말투가 처음부터 끝까지 같은가?
+3. 영어로 되돌리면 단어 순서까지 그대로 맞아떨어지는 문장이 있는가? 있으면 다시 쓴다.
+4. 지워도 뜻이 그대로인 문장이 있는가? 있으면 지운다.
+5. 지어낸 사실이나 약속, 근거 없는 과장이 있는가?
+6. 너무 매끈하게 다듬어 글쓴이의 말버릇이나 구체적인 내용이 사라지지 않았는가?
 
-## 9. Deliver
+## 9. 내놓는 방식
 
-- Give the finished text directly, without a lead-in such as "아래는 요청하신 글입니다" or an account of how it was written.
-- Add one line after the text only if an assumption shaped the result or a placeholder remains.
-- Offer several versions only on request, and make them differ in tone or approach, not just wording.
+- 완성된 글을 바로 준다. "아래는 요청하신 글입니다" 같은 머리말과 쓰는 과정 설명은 붙이지 않는다.
+- 결과를 좌우한 가정이나 [채울 내용]이 있을 때만 글 뒤에 한 줄로 알린다.
+- 여러 안은 요청받았을 때만 준다. 이때 낱말만 바꾸지 말고 말투나 접근을 다르게 한다.
 
-## Example
+## 예시
 
-**Request:** 거래처에 납기가 이틀 늦어진다고 메일 써 줘
+**요청:** 거래처에 납기가 이틀 늦어진다고 메일 써 줘
 
-**Awkward**
+**어색한 글**
 
 > 안녕하십니까. 귀사의 무궁한 발전을 기원합니다. 다름이 아니라 납기 일정에 대한 변경이 발생하게 되어 이에 대해 안내를 드리고자 합니다. 이로 인해 불편을 드리게 된 점에 대해 진심으로 사과의 말씀을 드립니다.
 
-**Natural**
+**자연스러운 글**
 
 > 제목: 납기 이틀 지연 안내 ([변경된 날짜] 도착 예정)
 >
@@ -136,4 +134,4 @@ Read it through as if aloud and fix what fails. Do not show the check.
 >
 > [이름] 드림
 
-The delay and the new date come first, the unknown reason is left blank instead of invented, and the email ends with what the reader can do.
+늦어진 사실과 새 날짜가 먼저 나오고, 모르는 사유는 지어내지 않고 비워 두었으며, 상대가 할 수 있는 일로 끝난다.

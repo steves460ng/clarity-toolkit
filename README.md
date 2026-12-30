@@ -77,7 +77,7 @@ Reviews only the current session. Every finding quotes your own words with a lin
 
 For new Korean text, translations into Korean, and interface copy. The assistant first settles who is writing to whom, where the text appears, and what the reader should do, and picks the speech level from that. It then writes in Korean sentence patterns instead of converting English ones, keeps honorifics in proportion, and avoids translationese and stock AI phrases. Translations are compared with the source for lost meaning, conditions, and certainty. For interface copy, it also covers buttons, error messages, line breaks, and particles after variables, so users never see "을(를)". Facts and commitments are not invented; unknown details stay as placeholders.
 
-**What you get:** the finished text without a lead-in, plus one line only when an assumption or a placeholder needs your attention. To polish text you already have, use `expand-edit`.
+**What you get:** the finished text without a lead-in, plus one line only when an assumption or a placeholder needs your attention. To polish text you already have, use `expand-edit`. The instructions in this skill are written in Korean.
 
 ### expand-edit — Polish Korean text and fill its gaps
 
